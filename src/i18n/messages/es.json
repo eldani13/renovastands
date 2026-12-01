@@ -1,0 +1,1059 @@
+{
+  "meta": {
+    "home": {
+      "title": "RENOVA | Stands, Mobiliario y Escenografía para Eventos en Atlanta, GA",
+      "description": "Diseño, fabricación y alquiler de stands para ferias, escenografías y mobiliario para eventos corporativos en Atlanta, Georgia y todo Estados Unidos."
+    },
+    "stands": {
+      "title": "Stands para Exposiciones y Ferias | RENOVA Atlanta",
+      "description": "Stands básicos, intermedios, premium y diseños a medida con transporte, montaje y desmontaje incluidos en Atlanta y todo EE. UU."
+    },
+    "scenography": {
+      "title": "Escenografías, Tarimas y Pantallas LED | RENOVA Atlanta",
+      "description": "Producción de escenarios, pasarelas, pantallas LED, proyección mapping y sistemas modulares para eventos y convenciones."
+    },
+    "furniture": {
+      "title": "Alquiler de Mobiliario y Equipos AV para Eventos | RENOVA Atlanta",
+      "description": "Alquiler de sillas, mesas cocteleras, salas lounge, televisores 4K y mobiliario corporativo con entrega e instalación."
+    },
+    "gallery": {
+      "title": "Galería de Proyectos y Portafolio | RENOVA Atlanta",
+      "description": "Explora nuestro portafolio de stands, escenografías, mobiliario y wraps personalizados realizados en ferias y eventos."
+    },
+    "about": {
+      "title": "Sobre Nosotros | RENOVA Event Solutions Atlanta",
+      "description": "Conoce la historia, misión, visión y valores de RENOVA: más de 10 años creando experiencias memorables para marcas y eventos en Estados Unidos."
+    },
+    "contact": {
+      "title": "Solicitar Cotización y Contacto | RENOVA Atlanta",
+      "description": "Solicita una cotización gratuita para tu stand, escenografía o mobiliario en Atlanta, Georgia. Respuesta en menos de 24 horas."
+    },
+    "pqrs": {
+      "title": "PQRS — Preguntas, Quejas, Reclamos y Sugerencias | RENOVA",
+      "description": "Canal oficial de atención al cliente de RENOVA en Atlanta para preguntas, quejas, reclamos y sugerencias."
+    }
+  },
+  "common": {
+    "specs_label": "Especificaciones",
+    "close": "Cerrar",
+    "previous": "Anterior",
+    "next": "Siguiente",
+    "of": "de",
+    "whatsapp_tooltip": "Chatea con nosotros en WhatsApp",
+    "whatsapp_greeting": "¡Hola! Me gustaría recibir más información sobre los servicios de RENOVA.",
+    "skip_to_content": "Ir al contenido principal"
+  },
+  "nav": {
+    "stands": "Stands",
+    "scenography": "Escenarios",
+    "furniture": "Mobiliario",
+    "gallery": "Galería",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "pqrs": "PQRS",
+    "cta": "Cotizar ahora",
+    "open_menu": "Abrir menú",
+    "close_menu": "Cerrar menú"
+  },
+  "home": {
+    "hero": {
+      "badge": "Atlanta, Georgia · Servicio en todo EE. UU.",
+      "title": "Transformamos tu evento con",
+      "title_yellow": "stands únicos",
+      "title_end": "y memorables",
+      "subtitle": "Diseño y fabricación de stands, escenografías, wraps personalizados y alquiler de mobiliario para ferias, expos y eventos corporativos.",
+      "cta_portfolio": "Ver portafolio",
+      "cta_quote": "Solicitar cotización",
+      "btn_contact": "Pide tu cotización",
+      "desc": "Wraps personalizados y espacios a medida para que tu marca destaque.",
+      "stats": {
+        "projects_value": "70+",
+        "projects_label": "Proyectos entregados",
+        "years_value": "10+",
+        "years_label": "Años de experiencia",
+        "clients_value": "40+",
+        "clients_label": "Marcas satisfechas"
+      }
+    },
+    "nosotros": {
+      "eyebrow": "Quiénes somos",
+      "title": "Nosotros",
+      "subtitle": "Combinamos creatividad, precisión técnica y logística integral en cada proyecto.",
+      "cta": "Conoce nuestra historia",
+      "mision": {
+        "title": "Misión",
+        "desc": "En RENOVA diseñamos y alquilamos stands que combinan creatividad, funcionalidad y sostenibilidad, ayudando a las marcas a destacar con experiencias únicas en cada evento."
+      },
+      "vision": {
+        "title": "Visión",
+        "desc": "Convertirnos en el socio estratégico de confianza para empresas que buscan impactar en ferias y exposiciones, liderando con soluciones modernas, accesibles y responsables."
+      },
+      "valores": {
+        "title": "Valores",
+        "desc": "Innovación constante, compromiso con la calidad, responsabilidad ambiental y cumplimiento puntual en cada proyecto."
+      }
+    },
+    "proyectos": {
+      "eyebrow": "Portafolio destacado",
+      "title": "Proyectos recientes",
+      "subtitle": "Stands, escenografías y wraps instalados en ferias y convenciones.",
+      "view_all": "Ver galería completa"
+    },
+    "services": {
+      "eyebrow": "Soluciones integrales",
+      "title": "Nuestros Servicios",
+      "subtitle": "Todo lo que tu marca necesita para brillar en ferias, congresos y activaciones.",
+      "learnMore": "Explorar servicio",
+      "items": {
+        "stands": {
+          "title": "Fabricación, alquiler y montaje de stands",
+          "desc": "Stands personalizados y modulares con materiales de alta calidad para ferias, congresos y eventos corporativos."
+        },
+        "scenography": {
+          "title": "Diseño y producción de escenografías",
+          "desc": "Escenografías innovadoras, tarimas, pantallas LED y estructuras a medida para lanzamientos y shows."
+        },
+        "furniture": {
+          "title": "Alquiler de mobiliario",
+          "desc": "Amplia gama de mobiliario y pantallas 4K para eventos, combinando comodidad, estilo y funcionalidad."
+        }
+      }
+    },
+    "cta": {
+      "title": "¿Listo para destacar en tu próximo evento?",
+      "description": "Cuéntanos tu idea y recibe una propuesta personalizada en menos de 24 horas hábiles.",
+      "primary": "Solicitar cotización",
+      "secondary": "Ver portafolio"
+    }
+  },
+  "stands": {
+    "title": "Stands para Exposiciones",
+    "text": "Desde módulos simples hasta diseños corporativos complejos, creamos espacios que conectan tu marca con tu audiencia.",
+    "tabs": {
+      "simple": "Básicos",
+      "basic": "Intermedios",
+      "advanced": "Premium",
+      "custom": "Personalizados"
+    },
+    "how_we_work": {
+      "title": "Cómo trabajamos",
+      "step1": {
+        "title": "Asesoría",
+        "desc": "Analizamos tus necesidades, objetivos y presupuesto para crear la propuesta perfecta."
+      },
+      "step2": {
+        "title": "Diseño",
+        "desc": "Nuestro equipo realiza renders 3D y planos detallados de tu stand."
+      },
+      "step3": {
+        "title": "Producción",
+        "desc": "Fabricamos tu stand con materiales de primera calidad en nuestros talleres."
+      },
+      "step4": {
+        "title": "Instalación",
+        "desc": "Nuestro equipo técnico instala y desmonta tu stand en el evento."
+      }
+    },
+    "quote_button": "Solicitar cotización",
+    "custom_quote_button": "Pedir cotización a medida",
+    "products": {
+      "simple": [
+        {
+          "title": "Stand Básico Modular",
+          "description": "Stand simple ideal para emprendedores y pequeños negocios",
+          "image": "/images/stands/basic-1.webp",
+          "specs": ["Estructura modular", "Sillas"]
+        },
+        {
+          "title": "Stand Básico Lineal",
+          "description": "Diseño lineal perfecto para pasillos de feria",
+          "image": "/images/stands/basic-2.webp",
+          "specs": [
+            "Pared posterior",
+            "Mostrador frontal",
+            "Gráficas incluidas",
+            "Sillas"
+          ]
+        },
+        {
+          "title": "Stand Básico Completo",
+          "description": "Stand funcional listo para recibir visitantes desde el primer minuto",
+          "image": "/images/stands/basic-3.webp",
+          "specs": ["Estructura modular", "Mesa y sillas"]
+        }
+      ],
+      "basic": [
+        {
+          "title": "Stand Intermedio en Esquina",
+          "description": "Aprovecha ambos frentes con este diseño abierto en esquina",
+          "image": "/images/stands/intermediate-1.webp",
+          "specs": [
+            "Doble acceso",
+            "Área de reuniones",
+            "Almacén",
+            "Punto de conexión eléctrica",
+            "Iluminación LED"
+          ]
+        },
+        {
+          "title": "Stand Intermedio Corporativo",
+          "description": "Equilibrio perfecto entre visibilidad de marca y espacio funcional",
+          "image": "/images/stands/intermediate-3.webp",
+          "specs": [
+            "Doble acceso",
+            "Área de reuniones",
+            "Almacén",
+            "Punto de conexión eléctrica",
+            "Iluminación LED"
+          ]
+        },
+        {
+          "title": "Stand Intermedio Isla",
+          "description": "Stand tipo isla con acceso y visibilidad por todos los lados",
+          "image": "/images/stands/intermediate-2.webp",
+          "specs": [
+            "Área VIP elevada",
+            "Pantallas LED",
+            "Punto de conexión eléctrica",
+            "Iluminación LED"
+          ]
+        }
+      ],
+      "advanced": [
+        {
+          "title": "Stand Premium Signature",
+          "description": "Diseño premium con acabados de lujo e iluminación arquitectónica",
+          "image": "/images/stands/premium-1.webp",
+          "specs": [
+            "Materiales premium",
+            "Iluminación profesional",
+            "Mobiliario de diseño",
+            "Iluminación LED"
+          ]
+        },
+        {
+          "title": "Stand Premium Corporativo",
+          "description": "Solución integral para grandes corporaciones y lanzamientos",
+          "image": "/images/stands/premium-2.webp",
+          "specs": [
+            "Tamaño a medida",
+            "Salas de reuniones",
+            "Kitchen / Bar",
+            "Sistema audiovisual",
+            "Iluminación LED"
+          ]
+        },
+        {
+          "title": "Stand Premium Ejecutivo",
+          "description": "Presencia de alto impacto pensada para ferias de gran formato",
+          "image": "/images/stands/premium-3.webp",
+          "specs": [
+            "Materiales premium",
+            "Iluminación profesional",
+            "Mobiliario de diseño",
+            "Iluminación LED"
+          ]
+        }
+      ],
+      "custom": [
+        {
+          "title": "Diseño a Medida Exclusivo",
+          "description": "Stand único diseñado específicamente para la identidad de tu marca",
+          "image": "/images/stands/custom-1.webp",
+          "specs": [
+            "Diseño exclusivo",
+            "Materiales especiales",
+            "Elementos interactivos",
+            "Branding integral",
+            "Iluminación LED"
+          ]
+        },
+        {
+          "title": "Experiencia Inmersiva a Medida",
+          "description": "Ambientación completa y escenografía según tu concepto creativo",
+          "image": "/images/stands/custom-2.webp",
+          "specs": [
+            "Concepto único",
+            "Escenografía completa",
+            "Efectos especiales",
+            "Experiencia inmersiva",
+            "Iluminación LED"
+          ]
+        },
+        {
+          "title": "Arquitectura Efímera a Medida",
+          "description": "Proyecto llave en mano desde el concepto 3D hasta el desmontaje",
+          "image": "/images/stands/custom-3.webp",
+          "specs": [
+            "Diseño exclusivo",
+            "Materiales especiales",
+            "Elementos interactivos",
+            "Branding integral",
+            "Iluminación LED"
+          ]
+        }
+      ]
+    },
+    "features": {
+      "title": "¿Por qué elegir nuestros stands?",
+      "feature1": {
+        "title": "Diseños a medida",
+        "desc": "Creamos stands adaptados a tu marca y a las necesidades del evento."
+      },
+      "feature2": {
+        "title": "Materiales de alta calidad",
+        "desc": "Usamos materiales duraderos y sostenibles para un acabado profesional."
+      },
+      "feature3": {
+        "title": "Servicio integral",
+        "desc": "Desde el diseño hasta la instalación, nos encargamos de todo el proceso."
+      },
+      "feature4": {
+        "title": "Equipo experimentado",
+        "desc": "Contamos con más de 10 años de experiencia en el sector."
+      }
+    },
+    "faqs": {
+      "title": "Preguntas frecuentes",
+      "items": [
+        {
+          "question": "¿Cuánto tiempo toma diseñar y construir un stand?",
+          "answer": "El tiempo varía según la complejidad. Un stand básico toma de 2 a 3 semanas, mientras que los diseños a medida pueden requerir de 4 a 6 semanas."
+        },
+        {
+          "question": "¿Incluyen transporte e instalación?",
+          "answer": "Sí, todos nuestros paquetes incluyen transporte, instalación y desmontaje en el lugar del evento."
+        },
+        {
+          "question": "¿Pueden trabajar con mi diseño existente?",
+          "answer": "Por supuesto. Podemos adaptarnos a tu identidad visual o trabajar con tus especificaciones de diseño."
+        },
+        {
+          "question": "¿Qué pasa si necesito cambios de última hora?",
+          "answer": "Ofrecemos flexibilidad para cambios menores hasta 48 horas antes del evento, sujetos a disponibilidad."
+        },
+        {
+          "question": "¿Trabajan fuera de Atlanta?",
+          "answer": "Sí, atendemos eventos en todo Estados Unidos. Los costos de transporte se calculan según la distancia."
+        }
+      ]
+    },
+    "cta": {
+      "title": "¿Necesitas un stand para tu próxima feria?",
+      "description": "Comparte las dimensiones de tu espacio y fecha del evento para preparar una propuesta 3D a medida.",
+      "primary": "Solicitar cotización",
+      "secondary": "Ver portafolio"
+    }
+  },
+  "scenography": {
+    "title": "Escenografías",
+    "categories": {
+      "stages": "Tarimas y Escenarios",
+      "screens": "Pantallas LED y AV",
+      "modulation": "Modulación y Estructuras"
+    },
+    "hero_text": "Creamos ambientes únicos con escenografías que transforman espacios y cautivan audiencias. Desde escenarios hasta proyección mapping.",
+    "button_text": "Solicitar cotización",
+    "category_details": {
+      "stages": {
+        "description": "Escenarios y plataformas para eventos y presentaciones",
+        "products": [
+          {
+            "title": "Tarima Básica",
+            "description": "Tarima estándar para presentaciones y conferencias",
+            "image": "/images/scenography/stage-basic.webp",
+            "specs": ["Incluye alfombra", "Escaleras laterales"]
+          },
+          {
+            "title": "Escenario Premium",
+            "description": "Escenario completo con sistema de iluminación profesional",
+            "image": "/images/scenography/stage-premium.webp",
+            "specs": ["Altura variable", "Iluminación LED", "Sistema de sonido"]
+          },
+          {
+            "title": "Pasarela de Moda",
+            "description": "Pasarela especializada para desfiles y lanzamientos",
+            "image": "/images/scenography/runway.webp",
+            "specs": [
+              "Iluminación profesional",
+              "Acabado premium",
+              "Backstage incluido"
+            ]
+          }
+        ]
+      },
+      "screens": {
+        "description": "Pantallas LED y sistemas audiovisuales profesionales",
+        "products": [
+          {
+            "title": "Pantalla LED Indoor P3",
+            "description": "Pantalla LED de alta resolución para interiores",
+            "image": "/images/scenography/led-screen.webp",
+            "specs": [
+              "Resolución 4K",
+              "Brillo 1200 nits",
+              "Modular",
+              "Control de contenido"
+            ]
+          },
+          {
+            "title": "Video Wall",
+            "description": "Pantallas de gran formato para experiencias inmersivas",
+            "image": "/images/scenography/video-wall.webp",
+            "specs": [
+              "Personalizado",
+              "Sin uniones visibles",
+              "Ultra HD",
+              "Gestión de contenido"
+            ]
+          },
+          {
+            "title": "Proyección Mapping",
+            "description": "Sistema completo de proyección arquitectónica",
+            "image": "/images/scenography/mapping.webp",
+            "specs": [
+              "Proyectores 4K",
+              "Software especializado",
+              "Calibración incluida",
+              "Contenido a medida"
+            ]
+          }
+        ]
+      },
+      "modulation": {
+        "description": "Sistemas modulares y estructuras personalizables",
+        "products": [
+          {
+            "title": "Sistema Modular",
+            "description": "Estructura modular profesional y reutilizable",
+            "image": "/images/scenography/modular-system.webp",
+            "specs": [
+              "Sistema alemán",
+              "Múltiples configuraciones",
+              "Reutilizable",
+              "Acabados premium"
+            ]
+          },
+          {
+            "title": "Estructura Tensada",
+            "description": "Sistemas de telas tensadas para grandes espacios",
+            "image": "/images/scenography/tensioned.webp",
+            "specs": [
+              "Telas ignífugas",
+              "Estructuras livianas",
+              "Montaje rápido",
+              "Diseños curvos"
+            ]
+          },
+          {
+            "title": "Backing LED",
+            "description": "Backing modular, resistente y personalizable con iluminación LED",
+            "image": "/images/scenography/backing.webp",
+            "specs": [
+              "Dimensiones variables",
+              "Estructura modular y liviana",
+              "Fácil montaje y transporte",
+              "Iluminación integrada"
+            ]
+          }
+        ]
+      }
+    },
+    "features_section": {
+      "title": "Ventajas de nuestras escenografías",
+      "feature1": {
+        "title": "Diseño innovador",
+        "description": "Creamos conceptos únicos que se ajustan a tu evento y al mensaje de tu marca."
+      },
+      "feature2": {
+        "title": "Tecnología avanzada",
+        "description": "Incorporamos las últimas tecnologías audiovisuales para generar experiencias impactantes."
+      },
+      "feature3": {
+        "title": "Flexibilidad total",
+        "description": "Sistemas modulares que se adaptan a cualquier espacio y pueden reconfigurarse según necesidad."
+      }
+    },
+    "process_section": {
+      "title": "Nuestro proceso creativo",
+      "step1": {
+        "title": "Conceptualización",
+        "description": "Desarrollamos el concepto creativo según tus objetivos y audiencia."
+      },
+      "step2": {
+        "title": "Diseño 3D",
+        "description": "Creamos renders fotorrealistas para que visualices el resultado final."
+      },
+      "step3": {
+        "title": "Producción",
+        "description": "Fabricamos y preparamos cada elemento con precisión y calidad."
+      },
+      "step4": {
+        "title": "Montaje",
+        "description": "Instalamos la escenografía completa y realizamos pruebas técnicas."
+      }
+    },
+    "cta_section": {
+      "title": "¿Listos para crear una experiencia única?",
+      "description": "Nuestro equipo de diseñadores y técnicos está preparado para hacer realidad tu visión más ambiciosa.",
+      "button1": "Solicitar cotización",
+      "button2": "Ver portafolio"
+    }
+  },
+  "furniture": {
+    "title": "Alquiler de Mobiliario",
+    "hero_text": "Mobiliario premium y equipos audiovisuales para crear ambientes perfectos. Desde sillas elegantes hasta sistemas de exhibición completos.",
+    "categories": {
+      "chairs": "Sillas",
+      "tvs": "TVs y Pantallas",
+      "furniture": "Mobiliario y Exhibición"
+    },
+    "category_details": {
+      "chairs": {
+        "description": "Sillas y asientos para todo tipo de eventos",
+        "products": [
+          {
+            "title": "Silla Coctelera",
+            "description": "Elegante silla coctelera ideal para eventos formales y stands",
+            "image": "/images/furniture/cocktail-chair.webp",
+            "specs": ["Ergonómica", "Base giratoria", "Altura ajustable"]
+          }
+        ]
+      },
+      "tvs": {
+        "description": "Televisores y pantallas para presentaciones y entretenimiento",
+        "products": [
+          {
+            "title": "TV LED 4K",
+            "description": "Televisor 4K ideal para presentaciones y contenido multimedia",
+            "image": "/images/furniture/led-tv.webp",
+            "specs": ["Resolución 4K", "Smart TV", "Soporte incluido"]
+          }
+        ]
+      },
+      "furniture": {
+        "description": "Mobiliario y elementos decorativos para ambientación completa",
+        "products": [
+          {
+            "title": "Mesa Coctelera",
+            "description": "Mesa redonda elegante para 1 a 3 personas",
+            "image": "/images/furniture/cocktail-table.webp",
+            "specs": ["Base estable", "Diseño moderno"]
+          },
+          {
+            "title": "Sofá Lounge",
+            "description": "Sofá corporativo para áreas VIP, ferias y congresos",
+            "image": "/images/furniture/sofa.webp",
+            "specs": ["Acabado premium", "Patas plegables"]
+          },
+          {
+            "title": "Roll Up Publicitario",
+            "description": "Pendón publicitario enrollable portátil de rápido montaje",
+            "image": "/images/furniture/roll-up.webp",
+            "specs": [
+              "Rápido y sin herramientas",
+              "Aluminio ligero y enrollable"
+            ]
+          }
+        ]
+      }
+    },
+    "button_text": "Alquilar",
+    "services_section": {
+      "title": "Servicios incluidos",
+      "service1": {
+        "title": "Entrega e instalación",
+        "description": "Transportamos, instalamos y distribuimos todo el mobiliario en tu evento sin complicaciones."
+      },
+      "service2": {
+        "title": "Soporte técnico",
+        "description": "Técnicos especializados para configurar y mantener el equipo audiovisual durante tu evento."
+      },
+      "service3": {
+        "title": "Limpieza y mantenimiento",
+        "description": "Todo nuestro mobiliario se entrega limpio y en perfecto estado, listo para tu evento."
+      }
+    },
+    "cta_section": {
+      "title": "¿Necesitas mobiliario para tu evento?",
+      "description": "Contamos con inventario propio de alta calidad en Atlanta. Solicita una cotización y recibe asesoría personalizada.",
+      "button1": "Solicitar cotización",
+      "button2": "Ver portafolio"
+    }
+  },
+  "gallery": {
+    "title": "Galería",
+    "filters": {
+      "all": "Todos",
+      "stands": "Stands",
+      "scenography": "Escenografías",
+      "furniture": "Mobiliario",
+      "wraps": "Wraps"
+    },
+    "hero_subtitle": "Explora nuestro portafolio de proyectos exitosos. Cada imagen cuenta la historia de un evento único y memorable.",
+    "no_results": "No se encontraron imágenes para esta categoría.",
+    "images": [
+      {
+        "id": "1",
+        "src": "/images/gallery/stand-1.webp",
+        "alt": "Stand corporativo moderno",
+        "title": "Stand corporativo moderno",
+        "category": "stands"
+      },
+      {
+        "id": "2",
+        "src": "/images/gallery/project-1.webp",
+        "alt": "Stand minimalista",
+        "title": "Stand minimalista",
+        "category": "stands"
+      },
+      {
+        "id": "3",
+        "src": "/images/gallery/stage-1.webp",
+        "alt": "Escenografía para evento",
+        "title": "Escenografía para evento",
+        "category": "scenography"
+      },
+      {
+        "id": "4",
+        "src": "/images/gallery/stage-2.webp",
+        "alt": "Escenario principal",
+        "title": "Escenario principal",
+        "category": "scenography"
+      },
+      {
+        "id": "5",
+        "src": "/images/gallery/stage-6.webp",
+        "alt": "Área lounge premium",
+        "title": "Área lounge premium",
+        "category": "furniture"
+      },
+      {
+        "id": "6",
+        "src": "/images/gallery/stage-10.webp",
+        "alt": "Mobiliario elegante",
+        "title": "Mobiliario elegante",
+        "category": "furniture"
+      },
+      {
+        "id": "7",
+        "src": "/images/gallery/project-4.webp",
+        "alt": "Stand premium en esquina",
+        "title": "Stand premium en esquina",
+        "category": "stands"
+      },
+      {
+        "id": "8",
+        "src": "/images/gallery/stage-3.webp",
+        "alt": "Pasarela de moda",
+        "title": "Pasarela de moda",
+        "category": "scenography"
+      },
+      {
+        "id": "9",
+        "src": "/images/gallery/stage-8.webp",
+        "alt": "Montaje corporativo",
+        "title": "Montaje corporativo",
+        "category": "furniture"
+      },
+      {
+        "id": "10",
+        "src": "/images/gallery/project-6.webp",
+        "alt": "Stand isla modular",
+        "title": "Stand isla modular",
+        "category": "stands"
+      },
+      {
+        "id": "11",
+        "src": "/images/gallery/stage-4.webp",
+        "alt": "Pantalla LED curva",
+        "title": "Pantalla LED curva",
+        "category": "scenography"
+      },
+      {
+        "id": "12",
+        "src": "/images/gallery/stage-9.webp",
+        "alt": "Sillas ghost transparentes",
+        "title": "Sillas ghost transparentes",
+        "category": "furniture"
+      },
+      {
+        "id": "13",
+        "src": "/images/gallery/project-7.webp",
+        "alt": "Stand personalizado",
+        "title": "Stand personalizado",
+        "category": "stands"
+      },
+      {
+        "id": "14",
+        "src": "/images/gallery/stage-5.webp",
+        "alt": "Proyección mapping",
+        "title": "Proyección mapping",
+        "category": "scenography"
+      },
+      {
+        "id": "15",
+        "src": "/images/gallery/wrap-1.webp",
+        "alt": "Wrap personalizado #1",
+        "title": "Wrap personalizado #1",
+        "category": "wraps"
+      },
+      {
+        "id": "16",
+        "src": "/images/gallery/wrap-2.webp",
+        "alt": "Wrap personalizado #2",
+        "title": "Wrap personalizado #2",
+        "category": "wraps"
+      },
+      {
+        "id": "17",
+        "src": "/images/gallery/wrap-3.webp",
+        "alt": "Wrap personalizado #3",
+        "title": "Wrap personalizado #3",
+        "category": "wraps"
+      },
+      {
+        "id": "18",
+        "src": "/images/gallery/wrap-4.webp",
+        "alt": "Wrap personalizado #4",
+        "title": "Wrap personalizado #4",
+        "category": "wraps"
+      },
+      {
+        "id": "19",
+        "src": "/images/gallery/wrap-5.webp",
+        "alt": "Wrap personalizado #5",
+        "title": "Wrap personalizado #5",
+        "category": "wraps"
+      },
+      {
+        "id": "20",
+        "src": "/images/gallery/wrap-6.webp",
+        "alt": "Wrap personalizado #6",
+        "title": "Wrap personalizado #6",
+        "category": "wraps"
+      },
+      {
+        "id": "21",
+        "src": "/images/gallery/wrap-7.webp",
+        "alt": "Wrap personalizado #7",
+        "title": "Wrap personalizado #7",
+        "category": "wraps"
+      },
+      {
+        "id": "22",
+        "src": "/images/gallery/wrap-8.webp",
+        "alt": "Wrap personalizado #8",
+        "title": "Wrap personalizado #8",
+        "category": "wraps"
+      }
+    ],
+    "stats": {
+      "stat1": { "value": "70+", "label": "Proyectos completados" },
+      "stat2": { "value": "10+", "label": "Años de experiencia" },
+      "stat3": { "value": "40+", "label": "Clientes satisfechos" }
+    },
+    "cta": {
+      "title": "¿Te inspira nuestro trabajo?",
+      "subtitle": "Cada proyecto es único y diseñado específicamente para nuestros clientes. Permítenos crear algo extraordinario para ti.",
+      "button1": "Iniciar mi proyecto",
+      "button2": "Hablar por WhatsApp"
+    }
+  },
+  "about": {
+    "title": "Sobre Nosotros",
+    "subtitle": "Creando experiencias memorables para marcas y eventos desde Atlanta para todo Estados Unidos",
+    "story": "En RENOVA transformamos ideas en espacios que conectan marcas con sus audiencias. Desde nuestra sede en Lawrenceville, área metropolitana de Atlanta, diseñamos, fabricamos e instalamos stands, escenografías, mobiliario y wraps personalizados con atención bilingüe y altos estándares de calidad.",
+    "mission_title": "Nuestra Misión",
+    "mission_desc": "Diseñar, fabricar y alquilar stands, escenografías y mobiliario que combinen creatividad, funcionalidad y sostenibilidad, ayudando a cada marca a generar un impacto real en sus ferias y eventos.",
+    "vision_title": "Nuestra Visión",
+    "vision_desc": "Ser el socio estratégico líder en Georgia y Estados Unidos para empresas que buscan experiencias de marca innovadoras, modernas y ejecutadas con puntualidad impecable.",
+    "values_title": "Nuestros Valores",
+    "values_subtitle": "Los principios que guían cada decisión, diseño y montaje",
+    "values": [
+      {
+        "title": "Excelencia",
+        "description": "Cuidamos cada acabado, estructura e iluminación para superar las expectativas de nuestros clientes."
+      },
+      {
+        "title": "Trabajo en Equipo",
+        "description": "Coordinamos diseño, carpintería, gráfica y logística como un solo equipo bilingüe."
+      },
+      {
+        "title": "Innovación",
+        "description": "Integramos sistemas modulares, pantallas LED y diseños a medida que elevan tu presencia de marca."
+      },
+      {
+        "title": "Compromiso",
+        "description": "Entregamos e instalamos a tiempo en Atlanta y en recintos feriales de todo Estados Unidos."
+      }
+    ],
+    "timeline_title": "Nuestra Trayectoria",
+    "timeline_subtitle": "Hitos que consolidan nuestra experiencia en la industria de eventos",
+    "milestones": [
+      {
+        "year": "2015",
+        "event": "Inicio de operaciones en diseño y montaje de espacios comerciales y eventos"
+      },
+      {
+        "year": "2018",
+        "event": "Incorporación de sistemas modulares, iluminación LED y producción escenográfica"
+      },
+      {
+        "year": "2021",
+        "event": "Consolidación de operaciones en el área metropolitana de Atlanta, Georgia"
+      },
+      {
+        "year": "2023",
+        "event": "Expansión de servicio de wraps personalizados y alquiler de mobiliario corporativo"
+      },
+      {
+        "year": "2025",
+        "event": "Más de 70 proyectos ejecutados para marcas en ferias y convenciones en EE. UU."
+      }
+    ],
+    "stats": [
+      { "value": "10+", "label": "Años de experiencia" },
+      { "value": "70+", "label": "Proyectos completados" },
+      { "value": "40+", "label": "Clientes satisfechos" },
+      { "value": "100%", "label": "Atención bilingüe EN/ES" }
+    ],
+    "cta": {
+      "title": "¿Listo para trabajar con nosotros?",
+      "description": "Cuéntanos sobre tu próxima feria o evento corporativo y recibe asesoría personalizada.",
+      "primary": "Iniciar proyecto",
+      "secondary": "Ver portafolio"
+    }
+  },
+  "contact": {
+    "title": "Solicitar cotización",
+    "subtitle": "Estamos aquí para hacer realidad tu próximo evento. Cuéntanos tu idea y te ayudaremos a crear una experiencia inolvidable.",
+    "form_section": {
+      "title": "Solicitar cotización",
+      "description": "Completa el formulario y nos pondremos en contacto en menos de 24 horas.",
+      "firstName": "Nombre",
+      "lastName": "Apellido",
+      "company": "Empresa",
+      "phone": "Número de contacto",
+      "phone_placeholder": "+1 770 123 4567",
+      "eventType": "Tipo de evento",
+      "eventType_placeholder": "Selecciona un tipo",
+      "boothSize": "Tamaño del stand",
+      "boothSize_placeholder": "Selecciona un tamaño",
+      "message": "Mensaje (opcional)",
+      "message_placeholder": "Cuéntanos detalles adicionales (fechas, ciudad, referencias de diseño, etc.)",
+      "submit": "Enviar solicitud",
+      "submitting": "Enviando…",
+      "eventTypes": [
+        "Feria / Expo",
+        "Lanzamiento de producto",
+        "Congreso / Convención",
+        "Retail Expo",
+        "Otro"
+      ],
+      "boothSizes": [
+        "9 m² (10x10 ft)",
+        "18 m² (20x10 ft)",
+        "36 m² (20x20 ft)",
+        "A medida"
+      ],
+      "upload": {
+        "label": "Logo de tu empresa (opcional)",
+        "cta": "Haz clic para subir",
+        "or_drag": "o arrastra el archivo aquí",
+        "hint": "PNG, JPG o WEBP · Máx. 3 MB",
+        "recommendation": "Recomendación: fondo transparente y mínimo 512×512 px para mejor calidad.",
+        "replace_hint": "Arrastra otra imagen para reemplazarla.",
+        "remove": "Quitar",
+        "invalid_file": "Archivo no permitido. Usa PNG, JPG o WEBP de máximo 3 MB."
+      },
+      "validation": {
+        "firstName": "Ingresa tu nombre (mínimo 2 caracteres).",
+        "lastName": "Ingresa tu apellido (mínimo 2 caracteres).",
+        "company": "Ingresa el nombre de tu empresa.",
+        "phone": "Ingresa un número de teléfono válido.",
+        "eventType": "Selecciona el tipo de evento.",
+        "boothSize": "Selecciona el tamaño del stand."
+      }
+    },
+    "success_message": {
+      "title": "¡Solicitud enviada con éxito!",
+      "description": "Hemos recibido tu solicitud. Código de referencia:",
+      "contact": "Contacto",
+      "company": "Empresa",
+      "event": "Evento",
+      "boothSize": "Tamaño del stand",
+      "phone": "Teléfono",
+      "logo": "Logo",
+      "send_another": "Enviar otra solicitud"
+    },
+    "error_message": {
+      "title": "No se pudo enviar",
+      "default": "Ocurrió un error al enviar tu solicitud. Puedes escribirnos directamente por WhatsApp."
+    },
+    "info_section": {
+      "title": "Información de contacto",
+      "phone_label": "Teléfonos",
+      "email_label": "Correo",
+      "address_label": "Dirección",
+      "hours_label": "Horario de atención"
+    },
+    "help_section": {
+      "title": "¿Necesitas ayuda inmediata?",
+      "description": "Para consultas urgentes o soporte durante eventos, contáctanos directamente:",
+      "call_now": "Llamar ahora",
+      "whatsapp": "WhatsApp"
+    },
+    "map_section": {
+      "title": "Nuestra ubicación",
+      "description": "Visítanos en nuestra sede principal en Lawrenceville / Atlanta, GA"
+    },
+    "faq_section": {
+      "title": "Preguntas frecuentes",
+      "faqs": [
+        {
+          "question": "¿Cuánto tardan en enviar una cotización?",
+          "answer": "Nos comprometemos a responder todas las solicitudes de cotización en un máximo de 24 horas hábiles."
+        },
+        {
+          "question": "¿Trabajan en ciudades fuera de Atlanta?",
+          "answer": "Sí, atendemos eventos en todo Estados Unidos y coordinamos logística e instalación en cualquier ciudad."
+        },
+        {
+          "question": "¿Ofrecen servicios de diseño personalizado?",
+          "answer": "Por supuesto. Todos nuestros proyectos incluyen diseño a medida adaptado a tu marca y objetivos."
+        }
+      ]
+    }
+  },
+  "pqrs": {
+    "title": "PQRS",
+    "subtitle": "Preguntas, Quejas, Reclamos y Sugerencias",
+    "hero_note": "Tu opinión es clave para seguir mejorando. Nos comprometemos a responder en un máximo de 5 días hábiles.",
+    "select_title": "Selecciona el tipo de solicitud",
+    "select_subtitle": "Elige la opción que mejor describa tu solicitud para habilitar el formulario",
+    "type": {
+      "question": {
+        "label": "Pregunta",
+        "description": "Solicita información sobre nuestros servicios, tiempos de entrega o políticas."
+      },
+      "complaint": {
+        "label": "Queja",
+        "description": "Comparte tu inconformidad con algún aspecto de la atención o el servicio."
+      },
+      "claim": {
+        "label": "Reclamo",
+        "description": "Solicita solución a un inconveniente específico durante un proyecto o alquiler."
+      },
+      "suggestion": {
+        "label": "Sugerencia",
+        "description": "Propón mejoras para nuestros productos, diseño o procesos de atención."
+      }
+    },
+    "form": {
+      "name": "Nombre completo",
+      "email": "Correo electrónico",
+      "phone": "Teléfono",
+      "company": "Empresa (opcional)",
+      "subject": "Asunto",
+      "subject_placeholder": "Resumen breve de tu solicitud",
+      "message": "Descripción detallada",
+      "message_placeholder": "Incluye fechas, evento o número de referencia para darte una respuesta más rápida.",
+      "privacy": "Acepto el tratamiento de mis datos de contacto para gestionar y responder esta solicitud.",
+      "submit": "Enviar solicitud",
+      "submitting": "Enviando…",
+      "info_title": "Información importante",
+      "info_items": [
+        "Responderemos a tu solicitud en un máximo de 5 días hábiles.",
+        "Recibirás un código de referencia para hacer seguimiento.",
+        "Para soporte urgente durante un evento, llama al +1 (770) 865-7552.",
+        "Los campos marcados con (*) son obligatorios."
+      ],
+      "validation": {
+        "type": "Selecciona el tipo de solicitud.",
+        "name": "Ingresa tu nombre completo.",
+        "email": "Ingresa un correo electrónico válido.",
+        "subject": "Ingresa un asunto breve (mínimo 4 caracteres).",
+        "message": "Describe tu solicitud (mínimo 10 caracteres).",
+        "privacy": "Debes aceptar el tratamiento de datos para continuar."
+      },
+      "success_title": "¡Solicitud registrada!",
+      "success_desc": "Tu solicitud ha sido preparada con el código de referencia:",
+      "success_whatsapp_cta": "Enviar también por WhatsApp",
+      "send_another": "Nueva solicitud",
+      "error_fallback": "No pudimos conectar con el servidor ahora mismo. Puedes enviarnos tu PQRS directamente por WhatsApp o correo con un clic."
+    },
+    "channels_title": "Otros canales de atención",
+    "channels": {
+      "phone_title": "Línea de atención",
+      "phone_note": "Lun - Sáb: 8:00 AM - 5:00 PM (EST)",
+      "whatsapp_title": "WhatsApp Directo",
+      "whatsapp_note": "Atención rápida en inglés y español",
+      "email_title": "Correo Electrónico",
+      "email_note": "Respuesta en 24 horas hábiles"
+    },
+    "rights_title": "Nuestro compromiso contigo",
+    "rights": [
+      {
+        "title": "Información clara",
+        "description": "Recibirás información transparente y oportuna sobre cotizaciones, plazos y condiciones."
+      },
+      {
+        "title": "Atención a reclamos",
+        "description": "Escuchamos y resolvemos cualquier novedad técnica o logística con prioridad."
+      },
+      {
+        "title": "Respuesta oportuna",
+        "description": "Garantizamos respuesta formal a todas las solicitudes en máximo 5 días hábiles."
+      },
+      {
+        "title": "Estándares de calidad",
+        "description": "Cumplimos con las especificaciones acordadas en diseño, fabricación y montaje."
+      }
+    ]
+  },
+  "footer": {
+    "about": "Soluciones creativas en stands, escenografías, wraps y mobiliario para eventos en Atlanta y todo Estados Unidos.",
+    "services_title": "Servicios",
+    "company_title": "Empresa",
+    "contact_us": "Contáctanos",
+    "rights": "Todos los derechos reservados.",
+    "created_by": "Creado por"
+  },
+  "reviews": {
+    "title": "Reseñas de clientes",
+    "subtitle": "Descubre lo que nuestros clientes dicen sobre nuestro trabajo",
+    "loading": "Cargando reseñas...",
+    "summary_text": "reseñas",
+    "write_button": "Escribir reseña",
+    "form": {
+      "title": "Comparte tu experiencia",
+      "name_label": "Nombre *",
+      "name_placeholder": "Tu nombre",
+      "email_label": "Correo *",
+      "email_placeholder": "tu@email.com",
+      "email_help": "Tu correo no se mostrará públicamente",
+      "rating_label": "Calificación *",
+      "comment_label": "Comentario *",
+      "comment_placeholder": "Cuéntanos tu experiencia con RENOVA...",
+      "submit_button": "Enviar reseña",
+      "submitting_button": "Enviando...",
+      "cancel_button": "Cancelar",
+      "validation_name": "Ingresa tu nombre (mínimo 2 caracteres).",
+      "validation_email": "Ingresa un correo electrónico válido.",
+      "validation_comment": "Escribe un comentario de al menos 10 caracteres."
+    },
+    "load_more_button": "Cargar más",
+    "loading_more_button": "Cargando...",
+    "shown_text": "mostradas",
+    "no_reviews": {
+      "title": "Aún no hay reseñas",
+      "subtitle": "¡Sé el primero en compartir tu experiencia!"
+    },
+    "error": {
+      "load": "No se pudieron cargar las reseñas en este momento.",
+      "load_more": "No se pudieron cargar más reseñas.",
+      "submit": "No se pudo enviar la reseña."
+    }
+  }
+}

@@ -1,0 +1,1059 @@
+{
+  "meta": {
+    "home": {
+      "title": "RENOVA | Trade Show Booths, Scenography & Event Furniture in Atlanta, GA",
+      "description": "Custom trade show booth design and rental, event scenography, custom wraps, and corporate furniture rental in Atlanta, Georgia and nationwide."
+    },
+    "stands": {
+      "title": "Exhibition & Trade Show Booths | RENOVA Atlanta",
+      "description": "Basic, intermediate, premium, and custom trade show booths with delivery, installation, and dismantling in Atlanta and across the USA."
+    },
+    "scenography": {
+      "title": "Event Scenography, Stages & LED Screens | RENOVA Atlanta",
+      "description": "Custom stages, runways, LED video walls, projection mapping, and modular structures for corporate events and trade shows."
+    },
+    "furniture": {
+      "title": "Event Furniture & AV Rental | RENOVA Atlanta",
+      "description": "Cocktail chairs, tables, lounge sofas, 4K TVs, and corporate event furniture rental with delivery and setup."
+    },
+    "gallery": {
+      "title": "Project Portfolio & Gallery | RENOVA Atlanta",
+      "description": "Explore our portfolio of completed trade show booths, scenography, event furniture setups, and custom wraps."
+    },
+    "about": {
+      "title": "About Us | RENOVA Event Solutions Atlanta",
+      "description": "Meet RENOVA: over 10 years designing and building trade show booths, scenography, and unforgettable brand experiences from Atlanta, GA."
+    },
+    "contact": {
+      "title": "Request a Quote & Contact | RENOVA Atlanta",
+      "description": "Request a free quote for your trade show booth, scenography, or event furniture in Atlanta, Georgia. Response within 24 hours."
+    },
+    "pqrs": {
+      "title": "Customer Care & PQRS | RENOVA Atlanta",
+      "description": "Official customer care portal for questions, complaints, claims, and suggestions at RENOVA Atlanta."
+    }
+  },
+  "common": {
+    "specs_label": "Specifications",
+    "close": "Close",
+    "previous": "Previous",
+    "next": "Next",
+    "of": "of",
+    "whatsapp_tooltip": "Chat with us on WhatsApp",
+    "whatsapp_greeting": "Hello! I would like more information about RENOVA's event services.",
+    "skip_to_content": "Skip to main content"
+  },
+  "nav": {
+    "stands": "Booths",
+    "scenography": "Scenography",
+    "furniture": "Furniture",
+    "gallery": "Gallery",
+    "about": "About Us",
+    "contact": "Contact",
+    "pqrs": "PQRS",
+    "cta": "Get a Quote",
+    "open_menu": "Open menu",
+    "close_menu": "Close menu"
+  },
+  "home": {
+    "hero": {
+      "badge": "Atlanta, Georgia · Nationwide Service",
+      "title": "We transform your event with",
+      "title_yellow": "unique & memorable",
+      "title_end": "booths",
+      "subtitle": "Custom trade show booth design and rental, event scenography, custom wraps, and corporate furniture for unforgettable brand experiences.",
+      "cta_portfolio": "View Portfolio",
+      "cta_quote": "Request a Quote",
+      "btn_contact": "Request your quote",
+      "desc": "Custom wraps and tailored spaces that make your brand stand out.",
+      "stats": {
+        "projects_value": "70+",
+        "projects_label": "Completed projects",
+        "years_value": "10+",
+        "years_label": "Years of experience",
+        "clients_value": "40+",
+        "clients_label": "Satisfied brands"
+      }
+    },
+    "nosotros": {
+      "eyebrow": "Who we are",
+      "title": "About Us",
+      "subtitle": "We blend creativity, technical precision, and turnkey logistics on every project.",
+      "cta": "Learn our story",
+      "mision": {
+        "title": "Mission",
+        "desc": "At RENOVA, we design and rent stands that combine creativity, functionality, and sustainability, helping brands stand out with unique experiences at every event."
+      },
+      "vision": {
+        "title": "Vision",
+        "desc": "To become the trusted strategic partner for companies seeking to make an impact at trade shows and exhibitions, leading with modern, accessible, and responsible solutions."
+      },
+      "valores": {
+        "title": "Values",
+        "desc": "Constant innovation, commitment to quality, environmental responsibility, and on-time execution on every project."
+      }
+    },
+    "proyectos": {
+      "eyebrow": "Featured portfolio",
+      "title": "Recent Projects",
+      "subtitle": "Booths, scenography, and custom wraps built for trade shows and conventions.",
+      "view_all": "View full gallery"
+    },
+    "services": {
+      "eyebrow": "Turnkey solutions",
+      "title": "Our Services",
+      "subtitle": "Everything your brand needs to stand out at trade shows, conventions, and activations.",
+      "learnMore": "Explore service",
+      "items": {
+        "stands": {
+          "title": "Booth manufacturing, rental & installation",
+          "desc": "Customized and modular stands built with high-quality materials for trade shows, expos, and corporate events."
+        },
+        "scenography": {
+          "title": "Scenography design & production",
+          "desc": "Innovative stages, LED screens, runways, and custom structures for product launches and live shows."
+        },
+        "furniture": {
+          "title": "Event furniture rental",
+          "desc": "Wide range of modern furniture and 4K displays combining comfort, style, and functionality."
+        }
+      }
+    },
+    "cta": {
+      "title": "Ready to stand out at your next event?",
+      "description": "Tell us about your event and receive a tailored proposal in under 24 business hours.",
+      "primary": "Request a Quote",
+      "secondary": "View Portfolio"
+    }
+  },
+  "stands": {
+    "title": "Exhibition Stands",
+    "text": "From simple booths to complex corporate designs, we create spaces that connect your brand with your audience.",
+    "tabs": {
+      "simple": "Basic",
+      "basic": "Intermediate",
+      "advanced": "Premium",
+      "custom": "Custom"
+    },
+    "how_we_work": {
+      "title": "How We Work",
+      "step1": {
+        "title": "Consultation",
+        "desc": "We analyze your needs, objectives, and budget to create the perfect proposal."
+      },
+      "step2": {
+        "title": "Design",
+        "desc": "Our design team creates 3D renders and detailed plans of your stand."
+      },
+      "step3": {
+        "title": "Production",
+        "desc": "We manufacture your stand with top-quality materials in our workshops."
+      },
+      "step4": {
+        "title": "Installation",
+        "desc": "Our technical team installs and dismantles your stand at the event."
+      }
+    },
+    "quote_button": "Get Quote",
+    "custom_quote_button": "Request Custom Quote",
+    "products": {
+      "simple": [
+        {
+          "title": "Modular Basic Booth",
+          "description": "Simple booth ideal for entrepreneurs and small businesses",
+          "image": "/images/stands/basic-1.webp",
+          "specs": ["Modular structure", "Chairs"]
+        },
+        {
+          "title": "Linear Basic Booth",
+          "description": "Perfect inline design for trade show aisles",
+          "image": "/images/stands/basic-2.webp",
+          "specs": [
+            "Back wall",
+            "Front counter",
+            "Graphics included",
+            "Chairs"
+          ]
+        },
+        {
+          "title": "Complete Basic Booth",
+          "description": "Functional turnkey booth ready to welcome visitors",
+          "image": "/images/stands/basic-3.webp",
+          "specs": ["Modular structure", "Table and chairs"]
+        }
+      ],
+      "basic": [
+        {
+          "title": "Corner Intermediate Booth",
+          "description": "Take advantage of both sides with this open corner design",
+          "image": "/images/stands/intermediate-1.webp",
+          "specs": [
+            "Double access",
+            "Meeting area",
+            "Storage",
+            "Electrical connection point",
+            "LED lighting"
+          ]
+        },
+        {
+          "title": "Corporate Intermediate Booth",
+          "description": "Ideal balance between brand visibility and functional space",
+          "image": "/images/stands/intermediate-3.webp",
+          "specs": [
+            "Double access",
+            "Meeting area",
+            "Storage",
+            "Electrical connection point",
+            "LED lighting"
+          ]
+        },
+        {
+          "title": "Island Intermediate Booth",
+          "description": "Island-type booth with 360-degree access from all sides",
+          "image": "/images/stands/intermediate-2.webp",
+          "specs": [
+            "Elevated VIP area",
+            "LED screens",
+            "Electrical connection point",
+            "LED lighting"
+          ]
+        }
+      ],
+      "advanced": [
+        {
+          "title": "Signature Premium Booth",
+          "description": "Premium design with luxury finishes and architectural lighting",
+          "image": "/images/stands/premium-1.webp",
+          "specs": [
+            "Premium materials",
+            "Professional lighting",
+            "Designer furniture",
+            "LED lighting"
+          ]
+        },
+        {
+          "title": "Corporate Premium Booth",
+          "description": "Comprehensive solution for large corporations and product launches",
+          "image": "/images/stands/premium-2.webp",
+          "specs": [
+            "Custom size",
+            "Meeting rooms",
+            "Kitchen / Bar",
+            "Audiovisual system",
+            "LED lighting"
+          ]
+        },
+        {
+          "title": "Executive Premium Booth",
+          "description": "High-impact presence crafted for large-scale trade shows",
+          "image": "/images/stands/premium-3.webp",
+          "specs": [
+            "Premium materials",
+            "Professional lighting",
+            "Designer furniture",
+            "LED lighting"
+          ]
+        }
+      ],
+      "custom": [
+        {
+          "title": "Exclusive Custom Design",
+          "description": "One-of-a-kind booth designed specifically around your brand",
+          "image": "/images/stands/custom-1.webp",
+          "specs": [
+            "Exclusive design",
+            "Special materials",
+            "Interactive elements",
+            "Comprehensive branding",
+            "LED lighting"
+          ]
+        },
+        {
+          "title": "Immersive Brand Experience",
+          "description": "Full spatial design and scenography tailored to your concept",
+          "image": "/images/stands/custom-2.webp",
+          "specs": [
+            "Unique concept",
+            "Complete scenography",
+            "Special effects",
+            "Immersive experience",
+            "LED lighting"
+          ]
+        },
+        {
+          "title": "Turnkey Custom Architecture",
+          "description": "End-to-end execution from 3D concept to post-event dismantling",
+          "image": "/images/stands/custom-3.webp",
+          "specs": [
+            "Exclusive design",
+            "Special materials",
+            "Interactive elements",
+            "Comprehensive branding",
+            "LED lighting"
+          ]
+        }
+      ]
+    },
+    "features": {
+      "title": "Why Choose Our Stands",
+      "feature1": {
+        "title": "Custom Designs",
+        "desc": "We create stands tailored to your brand and event needs."
+      },
+      "feature2": {
+        "title": "High-Quality Materials",
+        "desc": "We use durable and sustainable materials for a professional look."
+      },
+      "feature3": {
+        "title": "Comprehensive Service",
+        "desc": "From design to installation, we handle every step of the process."
+      },
+      "feature4": {
+        "title": "Experienced Team",
+        "desc": "Our team has over 10 years of experience in the industry."
+      }
+    },
+    "faqs": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "How long does it take to design and build a stand?",
+          "answer": "The timeline depends on complexity. A basic stand takes 2–3 weeks, while custom designs typically require 4–6 weeks."
+        },
+        {
+          "question": "Do you include transportation and installation?",
+          "answer": "Yes, all our packages include transportation, installation, and dismantling at the event venue."
+        },
+        {
+          "question": "Can you work with my existing design?",
+          "answer": "Absolutely. We can adapt your visual identity or fabricate directly from your design specifications."
+        },
+        {
+          "question": "What if I need last-minute changes?",
+          "answer": "We offer flexibility for minor changes up to 48 hours before the event, subject to availability."
+        },
+        {
+          "question": "Do you work outside of Atlanta?",
+          "answer": "Yes, we serve events throughout the United States. Logistics and transportation are quoted based on distance."
+        }
+      ]
+    },
+    "cta": {
+      "title": "Need a booth for your upcoming trade show?",
+      "description": "Share your booth dimensions and event date so we can prepare a custom 3D proposal.",
+      "primary": "Request a Quote",
+      "secondary": "View Portfolio"
+    }
+  },
+  "scenography": {
+    "title": "Scenography",
+    "categories": {
+      "stages": "Stages & Platforms",
+      "screens": "LED Screens & AV",
+      "modulation": "Modulation & Structures"
+    },
+    "hero_text": "We create unique environments with scenography that transforms spaces and captivates audiences. From stages to projection mapping.",
+    "button_text": "Get Quote",
+    "category_details": {
+      "stages": {
+        "description": "Stages and platforms for events and presentations",
+        "products": [
+          {
+            "title": "Basic Stage",
+            "description": "Standard stage for presentations and conferences",
+            "image": "/images/scenography/stage-basic.webp",
+            "specs": ["Carpet included", "Side steps"]
+          },
+          {
+            "title": "Premium Stage",
+            "description": "Complete stage with professional lighting system",
+            "image": "/images/scenography/stage-premium.webp",
+            "specs": ["Variable height", "LED lighting", "Sound system"]
+          },
+          {
+            "title": "Fashion Runway",
+            "description": "Specialized runway for fashion shows and launches",
+            "image": "/images/scenography/runway.webp",
+            "specs": [
+              "Professional lighting",
+              "Premium finish",
+              "Backstage included"
+            ]
+          }
+        ]
+      },
+      "screens": {
+        "description": "Professional LED screens and audiovisual systems",
+        "products": [
+          {
+            "title": "Indoor P3 LED Screen",
+            "description": "High-resolution LED screen for indoor venues",
+            "image": "/images/scenography/led-screen.webp",
+            "specs": [
+              "4K resolution",
+              "1200 nits brightness",
+              "Modular",
+              "Content control"
+            ]
+          },
+          {
+            "title": "Video Wall",
+            "description": "Large-format displays for immersive brand experiences",
+            "image": "/images/scenography/video-wall.webp",
+            "specs": [
+              "Customizable",
+              "Seamless display",
+              "Ultra HD",
+              "Content management"
+            ]
+          },
+          {
+            "title": "Projection Mapping",
+            "description": "Complete architectural projection system",
+            "image": "/images/scenography/mapping.webp",
+            "specs": [
+              "4K projectors",
+              "Specialized software",
+              "Calibration included",
+              "Custom content"
+            ]
+          }
+        ]
+      },
+      "modulation": {
+        "description": "Modular systems and customizable structures",
+        "products": [
+          {
+            "title": "Modular System",
+            "description": "Reusable professional modular structure",
+            "image": "/images/scenography/modular-system.webp",
+            "specs": [
+              "German system",
+              "Multiple configurations",
+              "Reusable",
+              "Premium finishes"
+            ]
+          },
+          {
+            "title": "Tensioned Structure",
+            "description": "Tensioned fabric systems for large spaces",
+            "image": "/images/scenography/tensioned.webp",
+            "specs": [
+              "Fire-retardant fabrics",
+              "Lightweight structures",
+              "Quick assembly",
+              "Curved designs"
+            ]
+          },
+          {
+            "title": "LED Backing",
+            "description": "Modular, durable, customizable backing with integrated LED lighting",
+            "image": "/images/scenography/backing.webp",
+            "specs": [
+              "Variable dimensions",
+              "Modular and lightweight",
+              "Easy assembly and transport",
+              "Integrated lighting"
+            ]
+          }
+        ]
+      }
+    },
+    "features_section": {
+      "title": "Advantages of Our Scenography",
+      "feature1": {
+        "title": "Innovative Design",
+        "description": "We create unique concepts that perfectly match your event and brand message."
+      },
+      "feature2": {
+        "title": "Advanced Technology",
+        "description": "We incorporate modern audiovisual technologies to create impactful experiences."
+      },
+      "feature3": {
+        "title": "Total Flexibility",
+        "description": "Modular systems that adapt to any space and can be reconfigured as needed."
+      }
+    },
+    "process_section": {
+      "title": "Our Creative Process",
+      "step1": {
+        "title": "Conceptualization",
+        "description": "We develop the creative concept based on your goals and audience."
+      },
+      "step2": {
+        "title": "3D Design",
+        "description": "We create photorealistic renders so you can visualize the final result."
+      },
+      "step3": {
+        "title": "Production",
+        "description": "We fabricate and prepare every element with precision and quality."
+      },
+      "step4": {
+        "title": "Assembly",
+        "description": "We install the complete scenography and run full technical checks."
+      }
+    },
+    "cta_section": {
+      "title": "Ready to create a unique experience?",
+      "description": "Our team of designers and technicians is ready to bring your most ambitious vision to life.",
+      "button1": "Request a Quote",
+      "button2": "View Portfolio"
+    }
+  },
+  "furniture": {
+    "title": "Furniture Rental",
+    "hero_text": "Premium furniture and audiovisual equipment to create perfect environments. From elegant seating to complete display setups.",
+    "categories": {
+      "chairs": "Chairs",
+      "tvs": "TVs & Displays",
+      "furniture": "Furniture & Displays"
+    },
+    "category_details": {
+      "chairs": {
+        "description": "Chairs and seating for all types of events",
+        "products": [
+          {
+            "title": "Cocktail Chair",
+            "description": "Elegant cocktail chair ideal for formal events and booths",
+            "image": "/images/furniture/cocktail-chair.webp",
+            "specs": ["Ergonomic", "Swivel base", "Adjustable height"]
+          }
+        ]
+      },
+      "tvs": {
+        "description": "Televisions and screens for presentations and entertainment",
+        "products": [
+          {
+            "title": "4K LED TV",
+            "description": "4K TV ideal for presentations and multimedia content",
+            "image": "/images/furniture/led-tv.webp",
+            "specs": ["4K Resolution", "Smart TV", "Stand included"]
+          }
+        ]
+      },
+      "furniture": {
+        "description": "Furniture and decorative elements for complete ambiance",
+        "products": [
+          {
+            "title": "Cocktail Table",
+            "description": "Elegant round cocktail table for 1–3 guests",
+            "image": "/images/furniture/cocktail-table.webp",
+            "specs": ["Stable base", "Modern finish"]
+          },
+          {
+            "title": "Lounge Sofa",
+            "description": "Corporate sofa for VIP lounges, trade shows, and conferences",
+            "image": "/images/furniture/sofa.webp",
+            "specs": ["Premium finish", "Folding legs"]
+          },
+          {
+            "title": "Roll-Up Banner",
+            "description": "Portable roll-up advertising display with rapid setup",
+            "image": "/images/furniture/roll-up.webp",
+            "specs": [
+              "Tool-free setup",
+              "Lightweight roll-up aluminum"
+            ]
+          }
+        ]
+      }
+    },
+    "button_text": "Rent Now",
+    "services_section": {
+      "title": "Included Services",
+      "service1": {
+        "title": "Delivery and Installation",
+        "description": "We transport, install, and arrange all furniture at your event seamlessly."
+      },
+      "service2": {
+        "title": "Technical Support",
+        "description": "Specialized technicians to configure and maintain audiovisual equipment during your event."
+      },
+      "service3": {
+        "title": "Cleaning and Maintenance",
+        "description": "All furniture is delivered spotless and in top condition, ready for your guests."
+      }
+    },
+    "cta_section": {
+      "title": "Need furniture for your event?",
+      "description": "We maintain our own high-quality inventory in Atlanta. Request a quote for personalized advice.",
+      "button1": "Request Quote",
+      "button2": "View Portfolio"
+    }
+  },
+  "gallery": {
+    "title": "Gallery",
+    "filters": {
+      "all": "All",
+      "stands": "Booths",
+      "scenography": "Scenography",
+      "furniture": "Furniture",
+      "wraps": "Wraps"
+    },
+    "hero_subtitle": "Explore our portfolio of successful projects. Each image tells the story of a unique and memorable event.",
+    "no_results": "No images found for this category.",
+    "images": [
+      {
+        "id": "1",
+        "src": "/images/gallery/stand-1.webp",
+        "alt": "Modern Corporate Booth",
+        "title": "Modern Corporate Booth",
+        "category": "stands"
+      },
+      {
+        "id": "2",
+        "src": "/images/gallery/project-1.webp",
+        "alt": "Minimalist Booth",
+        "title": "Minimalist Booth",
+        "category": "stands"
+      },
+      {
+        "id": "3",
+        "src": "/images/gallery/stage-1.webp",
+        "alt": "Event Scenography",
+        "title": "Event Scenography",
+        "category": "scenography"
+      },
+      {
+        "id": "4",
+        "src": "/images/gallery/stage-2.webp",
+        "alt": "Main Stage",
+        "title": "Main Stage",
+        "category": "scenography"
+      },
+      {
+        "id": "5",
+        "src": "/images/gallery/stage-6.webp",
+        "alt": "Premium Lounge Area",
+        "title": "Premium Lounge Area",
+        "category": "furniture"
+      },
+      {
+        "id": "6",
+        "src": "/images/gallery/stage-10.webp",
+        "alt": "Elegant Furniture Setup",
+        "title": "Elegant Furniture Setup",
+        "category": "furniture"
+      },
+      {
+        "id": "7",
+        "src": "/images/gallery/project-4.webp",
+        "alt": "Premium Corner Booth",
+        "title": "Premium Corner Booth",
+        "category": "stands"
+      },
+      {
+        "id": "8",
+        "src": "/images/gallery/stage-3.webp",
+        "alt": "Fashion Runway",
+        "title": "Fashion Runway",
+        "category": "scenography"
+      },
+      {
+        "id": "9",
+        "src": "/images/gallery/stage-8.webp",
+        "alt": "Corporate Event Furniture",
+        "title": "Corporate Event Furniture",
+        "category": "furniture"
+      },
+      {
+        "id": "10",
+        "src": "/images/gallery/project-6.webp",
+        "alt": "Modular Island Booth",
+        "title": "Modular Island Booth",
+        "category": "stands"
+      },
+      {
+        "id": "11",
+        "src": "/images/gallery/stage-4.webp",
+        "alt": "Curved LED Screen",
+        "title": "Curved LED Screen",
+        "category": "scenography"
+      },
+      {
+        "id": "12",
+        "src": "/images/gallery/stage-9.webp",
+        "alt": "Transparent Ghost Chairs",
+        "title": "Transparent Ghost Chairs",
+        "category": "furniture"
+      },
+      {
+        "id": "13",
+        "src": "/images/gallery/project-7.webp",
+        "alt": "Custom Trade Show Booth",
+        "title": "Custom Trade Show Booth",
+        "category": "stands"
+      },
+      {
+        "id": "14",
+        "src": "/images/gallery/stage-5.webp",
+        "alt": "Projection Mapping",
+        "title": "Projection Mapping",
+        "category": "scenography"
+      },
+      {
+        "id": "15",
+        "src": "/images/gallery/wrap-1.webp",
+        "alt": "Custom Wrap #1",
+        "title": "Custom Wrap #1",
+        "category": "wraps"
+      },
+      {
+        "id": "16",
+        "src": "/images/gallery/wrap-2.webp",
+        "alt": "Custom Wrap #2",
+        "title": "Custom Wrap #2",
+        "category": "wraps"
+      },
+      {
+        "id": "17",
+        "src": "/images/gallery/wrap-3.webp",
+        "alt": "Custom Wrap #3",
+        "title": "Custom Wrap #3",
+        "category": "wraps"
+      },
+      {
+        "id": "18",
+        "src": "/images/gallery/wrap-4.webp",
+        "alt": "Custom Wrap #4",
+        "title": "Custom Wrap #4",
+        "category": "wraps"
+      },
+      {
+        "id": "19",
+        "src": "/images/gallery/wrap-5.webp",
+        "alt": "Custom Wrap #5",
+        "title": "Custom Wrap #5",
+        "category": "wraps"
+      },
+      {
+        "id": "20",
+        "src": "/images/gallery/wrap-6.webp",
+        "alt": "Custom Wrap #6",
+        "title": "Custom Wrap #6",
+        "category": "wraps"
+      },
+      {
+        "id": "21",
+        "src": "/images/gallery/wrap-7.webp",
+        "alt": "Custom Wrap #7",
+        "title": "Custom Wrap #7",
+        "category": "wraps"
+      },
+      {
+        "id": "22",
+        "src": "/images/gallery/wrap-8.webp",
+        "alt": "Custom Wrap #8",
+        "title": "Custom Wrap #8",
+        "category": "wraps"
+      }
+    ],
+    "stats": {
+      "stat1": { "value": "70+", "label": "Projects Completed" },
+      "stat2": { "value": "10+", "label": "Years of Experience" },
+      "stat3": { "value": "40+", "label": "Satisfied Clients" }
+    },
+    "cta": {
+      "title": "Inspired by our work?",
+      "subtitle": "Every project is custom-built for our clients. Let us create something extraordinary for your next event.",
+      "button1": "Start My Project",
+      "button2": "Chat on WhatsApp"
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Creating unforgettable brand experiences from Atlanta across the United States",
+    "story": "At RENOVA, we transform ideas into high-impact spaces that connect brands with their audiences. From our headquarters in Lawrenceville in the Atlanta metro area, we design, fabricate, and install trade show booths, scenography, event furniture, and custom wraps with bilingual support and uncompromising quality.",
+    "mission_title": "Our Mission",
+    "mission_desc": "To design, fabricate, and rent booths, scenography, and furniture that combine creativity, functionality, and sustainability, helping every brand make a lasting impression.",
+    "vision_title": "Our Vision",
+    "vision_desc": "To be the leading strategic partner in Georgia and across the United States for companies seeking modern, innovative brand experiences delivered with punctual execution.",
+    "values_title": "Our Values",
+    "values_subtitle": "The core principles guiding every design, build, and installation",
+    "values": [
+      {
+        "title": "Excellence",
+        "description": "We obsess over every finish, structure, and lighting detail to exceed client expectations."
+      },
+      {
+        "title": "Teamwork",
+        "description": "Design, fabrication, graphics, and logistics work together as one seamless bilingual team."
+      },
+      {
+        "title": "Innovation",
+        "description": "We combine modular systems, LED technology, and custom designs to elevate your brand presence."
+      },
+      {
+        "title": "Reliability",
+        "description": "On-time delivery, installation, and dismantling in Atlanta and convention venues nationwide."
+      }
+    ],
+    "timeline_title": "Our Journey",
+    "timeline_subtitle": "Key milestones shaping our experience in the event industry",
+    "milestones": [
+      {
+        "year": "2015",
+        "event": "Founded operations specializing in commercial spaces and event installations"
+      },
+      {
+        "year": "2018",
+        "event": "Expanded into modular booth systems, LED lighting, and stage scenography"
+      },
+      {
+        "year": "2021",
+        "event": "Established headquarters in the Atlanta metro area, Georgia"
+      },
+      {
+        "year": "2023",
+        "event": "Launched custom wraps division and expanded corporate furniture inventory"
+      },
+      {
+        "year": "2025",
+        "event": "Over 70 completed trade show and corporate event projects across the USA"
+      }
+    ],
+    "stats": [
+      { "value": "10+", "label": "Years of Experience" },
+      { "value": "70+", "label": "Projects Completed" },
+      { "value": "40+", "label": "Satisfied Clients" },
+      { "value": "100%", "label": "Bilingual EN/ES Support" }
+    ],
+    "cta": {
+      "title": "Ready to work with us?",
+      "description": "Tell us about your upcoming trade show or corporate event and receive tailored advice.",
+      "primary": "Start a Project",
+      "secondary": "View Portfolio"
+    }
+  },
+  "contact": {
+    "title": "Request a Quote",
+    "subtitle": "We are here to bring your next event to life. Share your vision and we will help you build an unforgettable experience.",
+    "form_section": {
+      "title": "Request a Quote",
+      "description": "Complete the form and our team will respond within 24 hours.",
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "company": "Company",
+      "phone": "Contact Number",
+      "phone_placeholder": "+1 770 123 4567",
+      "eventType": "Event Type",
+      "eventType_placeholder": "Select a type",
+      "boothSize": "Booth Size",
+      "boothSize_placeholder": "Select a size",
+      "message": "Message (optional)",
+      "message_placeholder": "Share additional details (dates, city, design references, etc.)",
+      "submit": "Send Request",
+      "submitting": "Sending…",
+      "eventTypes": [
+        "Trade Show / Expo",
+        "Product Launch",
+        "Congress / Convention",
+        "Retail Expo",
+        "Other"
+      ],
+      "boothSizes": [
+        "9 m² (10x10 ft)",
+        "18 m² (20x10 ft)",
+        "36 m² (20x20 ft)",
+        "Custom"
+      ],
+      "upload": {
+        "label": "Company logo (optional)",
+        "cta": "Click to upload",
+        "or_drag": "or drag and drop your file here",
+        "hint": "PNG, JPG, or WEBP · Max 3 MB",
+        "recommendation": "Tip: transparent background and at least 512×512 px for best quality.",
+        "replace_hint": "Drop another image to replace it.",
+        "remove": "Remove",
+        "invalid_file": "Unsupported file. Please use PNG, JPG, or WEBP up to 3 MB."
+      },
+      "validation": {
+        "firstName": "Please enter your first name (at least 2 characters).",
+        "lastName": "Please enter your last name (at least 2 characters).",
+        "company": "Please enter your company name.",
+        "phone": "Please enter a valid phone number.",
+        "eventType": "Please select an event type.",
+        "boothSize": "Please select a booth size."
+      }
+    },
+    "success_message": {
+      "title": "Request sent successfully!",
+      "description": "We have received your request. Reference code:",
+      "contact": "Contact",
+      "company": "Company",
+      "event": "Event",
+      "boothSize": "Booth Size",
+      "phone": "Phone",
+      "logo": "Logo",
+      "send_another": "Send another request"
+    },
+    "error_message": {
+      "title": "Could not send request",
+      "default": "Something went wrong while sending your request. You can also message us directly on WhatsApp."
+    },
+    "info_section": {
+      "title": "Contact Information",
+      "phone_label": "Phones",
+      "email_label": "Email",
+      "address_label": "Address",
+      "hours_label": "Business Hours"
+    },
+    "help_section": {
+      "title": "Need immediate help?",
+      "description": "For urgent inquiries or on-site event support, reach out directly:",
+      "call_now": "Call Now",
+      "whatsapp": "WhatsApp"
+    },
+    "map_section": {
+      "title": "Our Location",
+      "description": "Visit our headquarters in Lawrenceville / Atlanta, GA"
+    },
+    "faq_section": {
+      "title": "Frequently Asked Questions",
+      "faqs": [
+        {
+          "question": "How long does it take to receive a quote?",
+          "answer": "We respond to all quote requests within a maximum of 24 business hours."
+        },
+        {
+          "question": "Do you work outside of Atlanta?",
+          "answer": "Yes, we serve trade shows and corporate events nationwide across the United States."
+        },
+        {
+          "question": "Do you offer custom design services?",
+          "answer": "Absolutely. Every project includes custom design tailored to your brand identity and event goals."
+        }
+      ]
+    }
+  },
+  "pqrs": {
+    "title": "PQRS",
+    "subtitle": "Questions, Complaints, Claims & Suggestions",
+    "hero_note": "Your feedback helps us keep improving. We commit to responding within a maximum of 5 business days.",
+    "select_title": "Select your request type",
+    "select_subtitle": "Choose the category that best describes your request to open the form",
+    "type": {
+      "question": {
+        "label": "Question",
+        "description": "Request information about our services, timelines, or policies."
+      },
+      "complaint": {
+        "label": "Complaint",
+        "description": "Share any dissatisfaction regarding customer care or service delivery."
+      },
+      "claim": {
+        "label": "Claim",
+        "description": "Request resolution for a specific issue during a project or rental."
+      },
+      "suggestion": {
+        "label": "Suggestion",
+        "description": "Share ideas to improve our products, designs, or service processes."
+      }
+    },
+    "form": {
+      "name": "Full Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "company": "Company (optional)",
+      "subject": "Subject",
+      "subject_placeholder": "Brief summary of your request",
+      "message": "Detailed description",
+      "message_placeholder": "Include dates, event name, or reference numbers so we can assist you faster.",
+      "privacy": "I consent to the processing of my contact details to manage and respond to this request.",
+      "submit": "Submit Request",
+      "submitting": "Submitting…",
+      "info_title": "Important information",
+      "info_items": [
+        "We respond to every request within a maximum of 5 business days.",
+        "You will receive a tracking reference code upon submission.",
+        "For urgent on-site event support, call +1 (770) 865-7552.",
+        "Fields marked with (*) are required."
+      ],
+      "validation": {
+        "type": "Please select a request type.",
+        "name": "Please enter your full name.",
+        "email": "Please enter a valid email address.",
+        "subject": "Please enter a brief subject (at least 4 characters).",
+        "message": "Please describe your request (at least 10 characters).",
+        "privacy": "You must accept the privacy notice to continue."
+      },
+      "success_title": "Request registered!",
+      "success_desc": "Your request has been logged under reference code:",
+      "success_whatsapp_cta": "Also send via WhatsApp",
+      "send_another": "New request",
+      "error_fallback": "We could not reach the server right now. You can send your PQRS directly via WhatsApp or email with one click."
+    },
+    "channels_title": "Other support channels",
+    "channels": {
+      "phone_title": "Phone Support",
+      "phone_note": "Mon - Sat: 8:00 AM - 5:00 PM (EST)",
+      "whatsapp_title": "Direct WhatsApp",
+      "whatsapp_note": "Fast bilingual support in English & Spanish",
+      "email_title": "Direct Email",
+      "email_note": "Response within 24 business hours"
+    },
+    "rights_title": "Our commitment to you",
+    "rights": [
+      {
+        "title": "Clear Information",
+        "description": "Receive transparent and timely details on quotes, timelines, and terms."
+      },
+      {
+        "title": "Priority Resolution",
+        "description": "We address any technical or logistical concern with top priority."
+      },
+      {
+        "title": "Timely Response",
+        "description": "Formal follow-up guaranteed within a maximum of 5 business days."
+      },
+      {
+        "title": "Quality Standards",
+        "description": "Every design, build, and installation meets our agreed specifications."
+      }
+    ]
+  },
+  "footer": {
+    "about": "Creative solutions in trade show booths, scenography, custom wraps, and event furniture in Atlanta and nationwide.",
+    "services_title": "Services",
+    "company_title": "Company",
+    "contact_us": "Contact Us",
+    "rights": "All rights reserved.",
+    "created_by": "Created by"
+  },
+  "reviews": {
+    "title": "Customer Reviews",
+    "subtitle": "Discover what our clients say about working with RENOVA",
+    "loading": "Loading reviews...",
+    "summary_text": "reviews",
+    "write_button": "Write a Review",
+    "form": {
+      "title": "Share Your Experience",
+      "name_label": "Name *",
+      "name_placeholder": "Your name",
+      "email_label": "Email *",
+      "email_placeholder": "you@email.com",
+      "email_help": "Your email will not be displayed publicly",
+      "rating_label": "Rating *",
+      "comment_label": "Comment *",
+      "comment_placeholder": "Tell us about your experience with RENOVA...",
+      "submit_button": "Submit Review",
+      "submitting_button": "Submitting...",
+      "cancel_button": "Cancel",
+      "validation_name": "Please enter your name (at least 2 characters).",
+      "validation_email": "Please enter a valid email address.",
+      "validation_comment": "Please write a comment of at least 10 characters."
+    },
+    "load_more_button": "Load more",
+    "loading_more_button": "Loading...",
+    "shown_text": "shown",
+    "no_reviews": {
+      "title": "No reviews yet",
+      "subtitle": "Be the first to share your experience!"
+    },
+    "error": {
+      "load": "Could not load reviews right now.",
+      "load_more": "Could not load more reviews.",
+      "submit": "Could not submit your review."
+    }
+  }
+}
